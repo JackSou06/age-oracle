@@ -1,0 +1,2770 @@
+{
+  "version": "2026.2",
+  "reference_year": 2026,
+  "region": "TW",
+  "calibrated": false,
+  "questions": [
+    {
+      "id": "games_01",
+      "category": "games",
+      "question": "小學時，你曾用 Game Boy 或 Game Boy Color 玩遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 36,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_01",
+      "category": "technology",
+      "question": "小學時，你曾使用有磁片插槽的電腦嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 39,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_01",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《神奇寶貝》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 31,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_01",
+      "category": "school",
+      "question": "小學時，老師曾使用透明投影片和投影機上課嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 37,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_01",
+      "category": "internet",
+      "question": "學生時期，你曾用 MSN Messenger 和同學聊天嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 34,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_01",
+      "category": "music",
+      "question": "學生時期，你曾用隨身聽播放卡式錄音帶嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 48,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_02",
+      "category": "games",
+      "question": "小學時，你曾用 Game Boy Advance 玩遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 29,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_02",
+      "category": "technology",
+      "question": "學生時期，你曾把資料存在 3.5 吋磁片裡嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 43,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_02",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《數碼寶貝》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 30,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_02",
+      "category": "school",
+      "question": "小學時，你曾看過老師用油印機印製考卷嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 51,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_02",
+      "category": "internet",
+      "question": "學生時期，你曾整理自己的無名小站相簿嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_02",
+      "category": "music",
+      "question": "學生時期，你曾用可攜式 CD 播放器聽音樂嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_03",
+      "category": "games",
+      "question": "小學時，你曾用 Nintendo DS 的觸控筆玩遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 24,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_03",
+      "category": "technology",
+      "question": "你曾在家中使用電話撥接上網，並聽過連線聲音嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 40,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_03",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《庫洛魔法使》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 32,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_03",
+      "category": "school",
+      "question": "小學時，你曾在教室用過互動式電子白板嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 18,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_03",
+      "category": "internet",
+      "question": "學生時期，你曾在 Yahoo 即時通使用狀態訊息嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 32,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_03",
+      "category": "music",
+      "question": "小學時，你曾錄下廣播中的歌曲來反覆聆聽嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 48,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_04",
+      "category": "games",
+      "question": "小學時，你曾在紅白機卡帶上吹氣，試著讓遊戲正常啟動嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 44,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_04",
+      "category": "technology",
+      "question": "你的第一支手機是沒有觸控螢幕的按鍵手機嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 31,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_04",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《爆走兄弟》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_04",
+      "category": "school",
+      "question": "你曾因疫情而在小學階段上過整班線上課嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 13,
+        "spread": 3,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_04",
+      "category": "internet",
+      "question": "學生時期，你曾以 BBS 作為主要的線上討論方式嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 44,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_04",
+      "category": "music",
+      "question": "學生時期，你曾把音樂燒錄成 CD 送給朋友嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 37,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_05",
+      "category": "games",
+      "question": "小學時，你曾在電腦上和同學一起玩 Minecraft 嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 19,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_05",
+      "category": "technology",
+      "question": "學生時期，你曾用獨立的 MP3 播放器聽音樂嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 33,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_05",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《灌籃高手》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_05",
+      "category": "school",
+      "question": "小學時，你曾在校內電腦課練習使用滑鼠嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 31,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_05",
+      "category": "internet",
+      "question": "小學時，你曾在手機上觀看短影片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 14,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_05",
+      "category": "music",
+      "question": "小學時，你曾以串流音樂平台作為主要聽歌方式嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 16,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_06",
+      "category": "games",
+      "question": "小學時，你曾為了寶可夢交換而帶實體連接線嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 34,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_06",
+      "category": "technology",
+      "question": "小學時，你曾使用 Windows XP 的電腦嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 28,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.5,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_06",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《妖怪手錶》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 19,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_06",
+      "category": "school",
+      "question": "小學時，你曾用錄音帶搭配英語課本學習嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_06",
+      "category": "internet",
+      "question": "學生時期，你曾在 Facebook 玩開心農場嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 33,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_06",
+      "category": "music",
+      "question": "學生時期，你曾購買黑膠唱片作為主要的音樂來源嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 60,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_07",
+      "category": "games",
+      "question": "學生時期，你曾到電動間玩大型遊戲機嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 48,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_07",
+      "category": "technology",
+      "question": "學生時期，你曾用 BB Call 接收數字訊息嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 49,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.8,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_07",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《忍者哈特利》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 28,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_07",
+      "category": "school",
+      "question": "學生時期，你曾用手寫信和外校筆友聯絡嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 46,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.4,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_07",
+      "category": "internet",
+      "question": "你曾用 ICQ 的號碼和朋友聯絡嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 43,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_07",
+      "category": "music",
+      "question": "學生時期，你曾在唱片行試聽新發行的專輯嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 43,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_08",
+      "category": "games",
+      "question": "小學時，你曾把彈珠帶去和同學一起玩嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 43,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "technology_08",
+      "category": "technology",
+      "question": "你曾親手替底片相機裝入底片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 44,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "animation_08",
+      "category": "animation",
+      "question": "小學時，你曾期待錄影帶出租店的新片上架嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 45,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "school_08",
+      "category": "school",
+      "question": "小學時，你曾繳交儲存在磁片中的電腦作業嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 38,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.7,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "internet_08",
+      "category": "internet",
+      "question": "小學時，你曾使用智慧型手機和同學傳訊息嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 17,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.1,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "music_08",
+      "category": "music",
+      "question": "學生時期，你曾用 MiniDisc 錄製或播放音樂嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 44,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.85
+      },
+      "answer_cost": 0.6,
+      "assumption": "人工世代經驗假設，尚未以真人資料校準。"
+    },
+    {
+      "id": "games_09",
+      "category": "games",
+      "question": "小學時，你曾和同學用紙製的尪仔標對打嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 58,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_09",
+      "category": "technology",
+      "question": "學生時期，你曾用投幣式公共電話打電話給家人嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 48,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.72
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_09",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《科學小飛俠》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 58,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.66
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_09",
+      "category": "school",
+      "question": "小學時，你曾在珠算課上撥算盤嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 55,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.62
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_09",
+      "category": "internet",
+      "question": "小學時，你曾登入 Roblox 和同學一起玩線上遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 13,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.69
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_09",
+      "category": "music",
+      "question": "小學時，你曾在家裡的唱盤上播放黑膠唱片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 64,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_10",
+      "category": "games",
+      "question": "小學時，你曾把繩子纏在木製陀螺上，再甩出去比賽嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 60,
+        "spread": 9,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_10",
+      "category": "technology",
+      "question": "小學時，你曾用轉動號碼盤的電話撥號嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 63,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_10",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《小甜甜》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 57,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.61
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_10",
+      "category": "school",
+      "question": "小學時，你曾翻閱紙本字典查不會寫的字嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 42,
+        "spread": 12,
+        "floor": 0.05,
+        "amplitude": 0.6
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_10",
+      "category": "internet",
+      "question": "小學時，你曾自己拍攝並上傳短影音嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 12,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.52
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_10",
+      "category": "music",
+      "question": "學生時期，你曾購買只有少量歌曲的實體單曲 CD 嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 40,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.57
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_11",
+      "category": "games",
+      "question": "小學時，你曾和朋友玩跳橡皮筋的遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 51,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.6
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_11",
+      "category": "technology",
+      "question": "學生時期，你曾親手用傳真機傳送文件嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 49,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.57
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_11",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《無敵鐵金剛》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 59,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.67
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_11",
+      "category": "school",
+      "question": "小學時，你曾把完成的作業拍照後上傳給老師嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 14,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.72
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_11",
+      "category": "internet",
+      "question": "學生時期，你曾在噗浪用時間軸發布近況嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 33,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.56
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_11",
+      "category": "music",
+      "question": "學生時期，你曾在書店購買紙本流行歌曲歌譜嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 54,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.52
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_12",
+      "category": "games",
+      "question": "學生時期，你曾去網咖和同學一起連線打電腦遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.72
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_12",
+      "category": "technology",
+      "question": "小學時，你曾用 VCD 播放機播放影片光碟嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_12",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《忍者亂太郎》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_12",
+      "category": "school",
+      "question": "小學時，家長曾透過手機通訊軟體接收班級通知嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 17,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.73
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_12",
+      "category": "internet",
+      "question": "學生時期，你曾在 Yahoo 奇摩家族參加線上社群嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.6
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_12",
+      "category": "music",
+      "question": "學生時期，你曾付費下載歌曲作為手機來電鈴聲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.63
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_13",
+      "category": "games",
+      "question": "學生時期，你曾買紙本遊戲攻略書來找破關方法嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 40,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_13",
+      "category": "technology",
+      "question": "學生時期，你曾用隨身碟把簡報帶到學校的電腦播放嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 30,
+        "spread": 9,
+        "floor": 0.05,
+        "amplitude": 0.6
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_13",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《海綿寶寶》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 25,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_13",
+      "category": "school",
+      "question": "學生時期，你曾在語言教室透過座位上的耳機聽錄音教材嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 42,
+        "spread": 9,
+        "floor": 0.05,
+        "amplitude": 0.57
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_13",
+      "category": "internet",
+      "question": "學生時期，你曾直接編輯 HTML 來製作自己的個人首頁嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 44,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.49
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_13",
+      "category": "music",
+      "question": "學生時期，你曾從音樂商店網站付費下載單首歌曲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 31,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.5
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_14",
+      "category": "games",
+      "question": "小學時，你曾使用 Nintendo 3DS 的裸眼 3D 功能玩遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 22,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_14",
+      "category": "technology",
+      "question": "學生時期，你曾把安裝光碟放進電腦來安裝軟體嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 40,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_14",
+      "category": "animation",
+      "question": "小學時，你曾追看電視播出的《妖精的尾巴》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 24,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.59
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_14",
+      "category": "school",
+      "question": "小學時，你曾看過老師用教室電視播放教學光碟嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 31,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.62
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_14",
+      "category": "internet",
+      "question": "小學時，你曾在瀏覽器裡玩需要 Flash 的小遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 28,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_14",
+      "category": "music",
+      "question": "小學時，你曾主要在 YouTube 聽有歌詞字幕的歌曲影片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 19,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.7
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_15",
+      "category": "games",
+      "question": "小學時，你曾拿著 Wii 遙控器玩體感運動遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 27,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.72
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_15",
+      "category": "technology",
+      "question": "學生時期，你曾把數位相機的記憶卡插進讀卡機取出照片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 34,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.63
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_15",
+      "category": "animation",
+      "question": "小學時，你曾在影音平台自行點選動畫集數，而不用等電視播出嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 15,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.74
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_15",
+      "category": "school",
+      "question": "學生時期，你曾在圖書館填寫紙本借書卡借書嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 57,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.64
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_15",
+      "category": "internet",
+      "question": "學生時期，你曾購買 LINE 貼圖送給同學嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 24,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.56
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_15",
+      "category": "music",
+      "question": "小學時，你曾因短影音的背景音樂而去找完整歌曲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 13,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.63
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_16",
+      "category": "games",
+      "question": "小學時，你曾把 Switch 的 Joy-Con 拆下來與同學一起玩嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 15,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.73
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_16",
+      "category": "technology",
+      "question": "小學時，你曾主要在平板電腦上查資料嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 14,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.67
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_16",
+      "category": "animation",
+      "question": "小學時，家裡主要用黑白電視收看節目嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 67,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.68
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_16",
+      "category": "school",
+      "question": "學生時期，你曾翻閱紙本升學招生簡章選擇學校嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 44,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.6
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_16",
+      "category": "internet",
+      "question": "學生時期，你曾到不需真名的網路聊天室和陌生人聊天嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 41,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.53
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_16",
+      "category": "music",
+      "question": "學生時期，你曾在校園民歌演唱會聽現場演出嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 58,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.54
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_17",
+      "category": "games",
+      "question": "小學時，你曾拿手機出門玩 Pokémon GO 嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 20,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.63
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_17",
+      "category": "technology",
+      "question": "小學時，你曾戴過能與家人通話的兒童智慧手錶嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 12,
+        "spread": 4,
+        "floor": 0.05,
+        "amplitude": 0.53
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_17",
+      "category": "animation",
+      "question": "小學時，你曾跟著家人收看電視布袋戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 53,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.58
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_17",
+      "category": "school",
+      "question": "學生時期，你曾用紙本地圖冊完成地理作業嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 46,
+        "spread": 11,
+        "floor": 0.05,
+        "amplitude": 0.56
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_17",
+      "category": "internet",
+      "question": "學生時期，你曾購買按小時計費的上網時數卡嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 46,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.59
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_17",
+      "category": "music",
+      "question": "學生時期，你曾把音樂 CD 轉成 MP3 檔案嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 35,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.66
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_18",
+      "category": "games",
+      "question": "小學時，你曾玩過手機上的《神廟逃亡》嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 23,
+        "spread": 5,
+        "floor": 0.05,
+        "amplitude": 0.62
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_18",
+      "category": "technology",
+      "question": "小學時，你曾把電池裝進隨身收音機收聽節目嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 59,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.66
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_18",
+      "category": "animation",
+      "question": "小學時，你曾在電影院戴立體眼鏡看 3D 動畫電影嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 24,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.61
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_18",
+      "category": "school",
+      "question": "小學時，你曾在電腦課操作 LOGO 的小海龜畫圖嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 43,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.54
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_18",
+      "category": "internet",
+      "question": "學生時期，你曾為了電子郵件的附件大小限制而先壓縮檔案嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 41,
+        "spread": 9,
+        "floor": 0.05,
+        "amplitude": 0.59
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_18",
+      "category": "music",
+      "question": "學生時期，你曾購買有唱片排行榜的實體音樂雜誌嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 49,
+        "spread": 9,
+        "floor": 0.05,
+        "amplitude": 0.53
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_19",
+      "category": "games",
+      "question": "小學時，你曾用掌上型液晶遊戲機玩接落物的遊戲嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 47,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.61
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_19",
+      "category": "technology",
+      "question": "小學時，家裡的電視需要轉動旋鈕才能換台嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 65,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.72
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_19",
+      "category": "animation",
+      "question": "小學時，家裡沒有有線電視，只能收看無線電視頻道嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "logistic",
+        "peak_age": 55,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_19",
+      "category": "school",
+      "question": "學生時期，你曾掃描紙本講義上的 QR Code 觀看解題影片嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 20,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.65
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_19",
+      "category": "internet",
+      "question": "小學時，你曾先把照片傳到電腦，才能上傳到網路相簿嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 29,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.66
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_19",
+      "category": "music",
+      "question": "學生時期，你曾用藍牙無線耳機作為主要聽歌設備嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 19,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.64
+      },
+      "answer_cost": 0.15,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "games_20",
+      "category": "games",
+      "question": "小學時，你曾把紙娃娃剪下來替換不同的衣服嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 56,
+        "spread": 10,
+        "floor": 0.05,
+        "amplitude": 0.58
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "technology_20",
+      "category": "technology",
+      "question": "學生時期，你曾使用獨立的電子辭典查單字嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 39,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.63
+      },
+      "answer_cost": 0.2,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "animation_20",
+      "category": "animation",
+      "question": "小學時，你曾用電視遙控器輸入三位數頻道號碼找卡通台嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 29,
+        "spread": 8,
+        "floor": 0.05,
+        "amplitude": 0.57
+      },
+      "answer_cost": 0.25,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "school_20",
+      "category": "school",
+      "question": "學生時期，你曾用打字機完成需要繳交的報告嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 65,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.5
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "internet_20",
+      "category": "internet",
+      "question": "學生時期，你曾瀏覽會自動播放 MIDI 背景音樂的個人網頁嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 45,
+        "spread": 6,
+        "floor": 0.05,
+        "amplitude": 0.55
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    },
+    {
+      "id": "music_20",
+      "category": "music",
+      "question": "學生時期，你曾在店裡的點唱機投幣選歌嗎？",
+      "options": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "regions": [
+        "TW"
+      ],
+      "reference_year": 2026,
+      "likelihood_model": {
+        "type": "gaussian_peak",
+        "peak_age": 64,
+        "spread": 7,
+        "floor": 0.05,
+        "amplitude": 0.5
+      },
+      "answer_cost": 0.3,
+      "assumption": "人工世代經驗假設；峰值、轉折年齡、機率與成本尚未以真人資料校準，不能視為世代調查結論。"
+    }
+  ],
+  "assumption_notice": "本題庫為臺灣文化背景的 2026 年設計快照。所有 likelihood 與回答成本都是人工假設；相似文化經驗可能相關，尚未估計聯合分布。",
+  "ordering": "六類按題號輪流交錯；固定順序基準可涵蓋多種類別。正式遊戲固定使用 BO 自適應選題。"
+}
