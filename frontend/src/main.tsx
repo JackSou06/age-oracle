@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import './style.css';
 
 type Policy = {threshold:number; diversity:number; cost:number; max_questions:number; estimator:'map'|'median'};
-type Selection='random'|'adaptive'|'ig';
+type Selection='adaptive';
 type Game = {selection:Selection;bank_version:string;question_bank_size:number;can_undo:boolean;id:string;version:number;done:boolean;question:{id:string;category:string;question:string}|null;question_count:number;effective_answers:number;policy:Policy;predicted_age:number|null;confidence:number;confidence_met:boolean;credible_interval:number[];entropy:number;next_information_gain:number|null;ages:number[];posterior:number[];history:{question_id:string;answer:string;information_gain:number}[];stop_reason:string|null};
 type Metrics = {mae:number;questions:number;objective:number;within2_accuracy:number;exact_accuracy:number;mean_confidence:number;confidence_met_rate:number;calibration_error:number};
 type Trace = {iteration:number;best_so_far:number;objective:number;source:string};
