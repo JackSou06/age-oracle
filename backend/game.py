@@ -7,7 +7,7 @@ from .core import AGES, Policy, choose, entropy, estimates, information_gain, up
 
 class Game:
     def __init__(self, bank, policy=None, selection="adaptive", seed=None):
-        if selection not in ("random", "adaptive", "ig"):
+        if selection != "adaptive":
             raise ValueError("Unknown selection method")
         self.id = uuid4().hex
         self.created = monotonic()
