@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+data/*.sqlite*
+.DS_Store
+.matplotlib-cache/
+
+frontend/public/data/
+frontend/public/report.html
