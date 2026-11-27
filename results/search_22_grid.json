@@ -1,0 +1,554 @@
+{
+  "method": "grid",
+  "seed": 22,
+  "trace": [
+    {
+      "iteration": 1,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.4507495164871216,
+        "cost": 0.9897000789642334,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.859333333333334,
+      "best_so_far": 7.859333333333334,
+      "mae": 1.2266666666666666,
+      "questions": 33.163333333333334,
+      "confidence_met_rate": 0.5066666666666667,
+      "source": "initial_sobol",
+      "seconds": 0.033684415990137495,
+      "warnings": []
+    },
+    {
+      "iteration": 2,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.6937990784645081,
+        "cost": 0.13374197483062744,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.7700000000000005,
+      "best_so_far": 7.7700000000000005,
+      "mae": 1.25,
+      "questions": 32.6,
+      "confidence_met_rate": 0.5,
+      "source": "initial_sobol",
+      "seconds": 0.03342024999437854,
+      "warnings": []
+    },
+    {
+      "iteration": 3,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.8337386846542358,
+        "cost": 0.6890403032302856,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.840666666666667,
+      "best_so_far": 7.7700000000000005,
+      "mae": 1.2266666666666666,
+      "questions": 33.07,
+      "confidence_met_rate": 0.49333333333333335,
+      "source": "initial_sobol",
+      "seconds": 0.033660209010122344,
+      "warnings": []
+    },
+    {
+      "iteration": 4,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0921538695693016,
+        "cost": 0.4336681663990021,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.752666666666666,
+      "best_so_far": 7.752666666666666,
+      "mae": 1.2366666666666666,
+      "questions": 32.58,
+      "confidence_met_rate": 0.5,
+      "source": "initial_sobol",
+      "seconds": 0.03357466599845793,
+      "warnings": []
+    },
+    {
+      "iteration": 5,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.23327171802520752,
+        "cost": 0.6183302402496338,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.764,
+      "best_so_far": 7.752666666666666,
+      "mae": 1.2266666666666666,
+      "questions": 32.68666666666667,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "initial_sobol",
+      "seconds": 0.03337199999077711,
+      "warnings": []
+    },
+    {
+      "iteration": 6,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0,
+        "cost": 0.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.818666666666667,
+      "best_so_far": 7.752666666666666,
+      "mae": 1.2766666666666666,
+      "questions": 32.71,
+      "confidence_met_rate": 0.49666666666666665,
+      "source": "grid",
+      "seconds": 0.03334091600845568,
+      "warnings": []
+    },
+    {
+      "iteration": 7,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0,
+        "cost": 0.25,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.744,
+      "best_so_far": 7.744,
+      "mae": 1.22,
+      "questions": 32.62,
+      "confidence_met_rate": 0.49666666666666665,
+      "source": "grid",
+      "seconds": 0.03298025000549387,
+      "warnings": []
+    },
+    {
+      "iteration": 8,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0,
+        "cost": 0.5,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.724000000000001,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.1933333333333334,
+      "questions": 32.653333333333336,
+      "confidence_met_rate": 0.49333333333333335,
+      "source": "grid",
+      "seconds": 0.03289812500588596,
+      "warnings": []
+    },
+    {
+      "iteration": 9,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0,
+        "cost": 0.75,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.77,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2133333333333334,
+      "questions": 32.78333333333333,
+      "confidence_met_rate": 0.49333333333333335,
+      "source": "grid",
+      "seconds": 0.03327558400633279,
+      "warnings": []
+    },
+    {
+      "iteration": 10,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.0,
+        "cost": 1.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.842666666666666,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.23,
+      "questions": 33.06333333333333,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "grid",
+      "seconds": 0.0341855000006035,
+      "warnings": []
+    },
+    {
+      "iteration": 11,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.25,
+        "cost": 0.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.859999999999999,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.3833333333333333,
+      "questions": 32.38333333333333,
+      "confidence_met_rate": 0.51,
+      "source": "grid",
+      "seconds": 0.03287245899264235,
+      "warnings": []
+    },
+    {
+      "iteration": 12,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.25,
+        "cost": 0.25,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.759333333333333,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2166666666666666,
+      "questions": 32.71333333333333,
+      "confidence_met_rate": 0.5,
+      "source": "grid",
+      "seconds": 0.0337505829957081,
+      "warnings": []
+    },
+    {
+      "iteration": 13,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.25,
+        "cost": 0.5,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.726,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2066666666666668,
+      "questions": 32.596666666666664,
+      "confidence_met_rate": 0.5066666666666667,
+      "source": "grid",
+      "seconds": 0.03354620799655095,
+      "warnings": []
+    },
+    {
+      "iteration": 14,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.25,
+        "cost": 0.75,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.831333333333333,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2466666666666666,
+      "questions": 32.92333333333333,
+      "confidence_met_rate": 0.48333333333333334,
+      "source": "grid",
+      "seconds": 0.033766375010600314,
+      "warnings": []
+    },
+    {
+      "iteration": 15,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.25,
+        "cost": 1.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.828666666666667,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.23,
+      "questions": 32.99333333333333,
+      "confidence_met_rate": 0.49666666666666665,
+      "source": "grid",
+      "seconds": 0.03326675000425894,
+      "warnings": []
+    },
+    {
+      "iteration": 16,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.5,
+        "cost": 0.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.882666666666667,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.3766666666666667,
+      "questions": 32.53,
+      "confidence_met_rate": 0.5,
+      "source": "grid",
+      "seconds": 0.033547417013323866,
+      "warnings": []
+    },
+    {
+      "iteration": 17,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.5,
+        "cost": 0.25,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.794666666666667,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2433333333333334,
+      "questions": 32.75666666666667,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "grid",
+      "seconds": 0.03370004199678078,
+      "warnings": []
+    },
+    {
+      "iteration": 18,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.5,
+        "cost": 0.5,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.773333333333333,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2266666666666666,
+      "questions": 32.733333333333334,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "grid",
+      "seconds": 0.03322762499738019,
+      "warnings": []
+    },
+    {
+      "iteration": 19,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.5,
+        "cost": 0.75,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.8406666666666665,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.24,
+      "questions": 33.00333333333333,
+      "confidence_met_rate": 0.4866666666666667,
+      "source": "grid",
+      "seconds": 0.033700917003443465,
+      "warnings": []
+    },
+    {
+      "iteration": 20,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.5,
+        "cost": 1.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.89,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2566666666666666,
+      "questions": 33.166666666666664,
+      "confidence_met_rate": 0.51,
+      "source": "grid",
+      "seconds": 0.03409720800118521,
+      "warnings": []
+    },
+    {
+      "iteration": 21,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.75,
+        "cost": 0.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.903333333333334,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.3766666666666667,
+      "questions": 32.63333333333333,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "grid",
+      "seconds": 0.03343916599988006,
+      "warnings": []
+    },
+    {
+      "iteration": 22,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.75,
+        "cost": 0.25,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.836666666666668,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2633333333333334,
+      "questions": 32.86666666666667,
+      "confidence_met_rate": 0.5,
+      "source": "grid",
+      "seconds": 0.03347333300916944,
+      "warnings": []
+    },
+    {
+      "iteration": 23,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.75,
+        "cost": 0.5,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.818,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2533333333333334,
+      "questions": 32.82333333333333,
+      "confidence_met_rate": 0.5033333333333333,
+      "source": "grid",
+      "seconds": 0.03368929200223647,
+      "warnings": []
+    },
+    {
+      "iteration": 24,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.75,
+        "cost": 0.75,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.847333333333333,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.23,
+      "questions": 33.086666666666666,
+      "confidence_met_rate": 0.4866666666666667,
+      "source": "grid",
+      "seconds": 0.033786333995522,
+      "warnings": []
+    },
+    {
+      "iteration": 25,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.75,
+        "cost": 1.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.878666666666667,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.21,
+      "questions": 33.343333333333334,
+      "confidence_met_rate": 0.5133333333333333,
+      "source": "grid",
+      "seconds": 0.034334041993133724,
+      "warnings": []
+    },
+    {
+      "iteration": 26,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 1.0,
+        "cost": 0.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.794666666666667,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2566666666666666,
+      "questions": 32.69,
+      "confidence_met_rate": 0.5,
+      "source": "grid",
+      "seconds": 0.033954374986933544,
+      "warnings": []
+    },
+    {
+      "iteration": 27,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 1.0,
+        "cost": 0.25,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.768,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.26,
+      "questions": 32.54,
+      "confidence_met_rate": 0.5166666666666667,
+      "source": "grid",
+      "seconds": 0.03361670800950378,
+      "warnings": []
+    },
+    {
+      "iteration": 28,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 1.0,
+        "cost": 0.5,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.813333333333334,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2466666666666666,
+      "questions": 32.833333333333336,
+      "confidence_met_rate": 0.5,
+      "source": "grid",
+      "seconds": 0.03334954200545326,
+      "warnings": []
+    },
+    {
+      "iteration": 29,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 1.0,
+        "cost": 0.75,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.843333333333334,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.22,
+      "questions": 33.11666666666667,
+      "confidence_met_rate": 0.4866666666666667,
+      "source": "grid",
+      "seconds": 0.033621834008954465,
+      "warnings": []
+    },
+    {
+      "iteration": 30,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 1.0,
+        "cost": 1.0,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "objective": 7.889333333333334,
+      "best_so_far": 7.724000000000001,
+      "mae": 1.2066666666666668,
+      "questions": 33.413333333333334,
+      "confidence_met_rate": 0.49,
+      "source": "grid",
+      "seconds": 0.03446266599348746,
+      "warnings": []
+    }
+  ],
+  "best_policy": {
+    "threshold": 0.95,
+    "diversity": 0.0,
+    "cost": 0.5,
+    "max_questions": 40,
+    "estimator": "median"
+  },
+  "best_objective": 7.724000000000001
+}

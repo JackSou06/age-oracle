@@ -1,0 +1,818 @@
+[
+  {
+    "scenario": "matched",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "objective",
+    "mean_difference": -0.08040000000000021,
+    "ci95": [
+      -0.10940000000000047,
+      -0.05139999999999993
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.03399999999999892
+      },
+      {
+        "seed": 22,
+        "difference": -0.06700000000000017
+      },
+      {
+        "seed": 33,
+        "difference": -0.06100000000000083
+      },
+      {
+        "seed": 44,
+        "difference": -0.12200000000000077
+      },
+      {
+        "seed": 55,
+        "difference": -0.11800000000000033
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "mae",
+    "mean_difference": -0.052000000000000005,
+    "ci95": [
+      -0.07100000000000004,
+      -0.03299999999999996
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.030000000000000027
+      },
+      {
+        "seed": 22,
+        "difference": -0.03499999999999992
+      },
+      {
+        "seed": 33,
+        "difference": -0.03499999999999992
+      },
+      {
+        "seed": 44,
+        "difference": -0.08000000000000007
+      },
+      {
+        "seed": 55,
+        "difference": -0.08000000000000007
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "questions",
+    "mean_difference": -0.14200000000000088,
+    "ci95": [
+      -0.19200000000000159,
+      -0.0759999999999991
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.01999999999999602
+      },
+      {
+        "seed": 22,
+        "difference": -0.1600000000000037
+      },
+      {
+        "seed": 33,
+        "difference": -0.13000000000000256
+      },
+      {
+        "seed": 44,
+        "difference": -0.21000000000000085
+      },
+      {
+        "seed": 55,
+        "difference": -0.19000000000000128
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "objective",
+    "mean_difference": -0.004399999999999515,
+    "ci95": [
+      -0.10319999999999947,
+      0.07100000000000044
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.06400000000000006
+      },
+      {
+        "seed": 22,
+        "difference": 0.08200000000000074
+      },
+      {
+        "seed": 33,
+        "difference": 0.06300000000000061
+      },
+      {
+        "seed": 44,
+        "difference": -0.05399999999999938
+      },
+      {
+        "seed": 55,
+        "difference": -0.1769999999999996
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "mae",
+    "mean_difference": -0.028000000000000025,
+    "ci95": [
+      -0.13200000000000003,
+      0.03499999999999996
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.04499999999999993
+      },
+      {
+        "seed": 22,
+        "difference": 0.02499999999999991
+      },
+      {
+        "seed": 33,
+        "difference": 0.030000000000000027
+      },
+      {
+        "seed": 44,
+        "difference": -0.014999999999999902
+      },
+      {
+        "seed": 55,
+        "difference": -0.2250000000000001
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "questions",
+    "mean_difference": 0.11799999999999997,
+    "ci95": [
+      -0.05000000000000071,
+      0.2430000000000007
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.09499999999999886
+      },
+      {
+        "seed": 22,
+        "difference": 0.2850000000000037
+      },
+      {
+        "seed": 33,
+        "difference": 0.16499999999999915
+      },
+      {
+        "seed": 44,
+        "difference": -0.19500000000000028
+      },
+      {
+        "seed": 55,
+        "difference": 0.23999999999999844
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "objective",
+    "mean_difference": -0.0032000000000000028,
+    "ci95": [
+      -0.040000000000000216,
+      0.03600000000000012
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.06400000000000006
+      },
+      {
+        "seed": 22,
+        "difference": 0.009000000000000341
+      },
+      {
+        "seed": 33,
+        "difference": -0.004000000000000448
+      },
+      {
+        "seed": 44,
+        "difference": -0.06400000000000006
+      },
+      {
+        "seed": 55,
+        "difference": -0.020999999999999908
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "mae",
+    "mean_difference": 0.008999999999999985,
+    "ci95": [
+      -0.007000000000000029,
+      0.029999999999999936
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.04499999999999993
+      },
+      {
+        "seed": 22,
+        "difference": -0.010000000000000009
+      },
+      {
+        "seed": 33,
+        "difference": 0.020000000000000018
+      },
+      {
+        "seed": 44,
+        "difference": -0.004999999999999893
+      },
+      {
+        "seed": 55,
+        "difference": -0.0050000000000001155
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "questions",
+    "mean_difference": -0.06100000000000207,
+    "ci95": [
+      -0.18200000000000288,
+      0.05999999999999872
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.09499999999999886
+      },
+      {
+        "seed": 22,
+        "difference": 0.09499999999999886
+      },
+      {
+        "seed": 33,
+        "difference": -0.12000000000000455
+      },
+      {
+        "seed": 44,
+        "difference": -0.2950000000000017
+      },
+      {
+        "seed": 55,
+        "difference": -0.08000000000000185
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "objective",
+    "mean_difference": -0.005599999999999383,
+    "ci95": [
+      -0.051799999999999,
+      0.02700000000000067
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.034000000000000696
+      },
+      {
+        "seed": 22,
+        "difference": 0.0
+      },
+      {
+        "seed": 33,
+        "difference": 0.03200000000000092
+      },
+      {
+        "seed": 44,
+        "difference": -0.09699999999999864
+      },
+      {
+        "seed": 55,
+        "difference": 0.0030000000000001137
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "mae",
+    "mean_difference": -0.014000000000000012,
+    "ci95": [
+      -0.02800000000000007,
+      -0.0029999999999998916
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.0050000000000001155
+      },
+      {
+        "seed": 22,
+        "difference": -0.015000000000000124
+      },
+      {
+        "seed": 33,
+        "difference": 0.0050000000000001155
+      },
+      {
+        "seed": 44,
+        "difference": -0.014999999999999902
+      },
+      {
+        "seed": 55,
+        "difference": -0.040000000000000036
+      }
+    ]
+  },
+  {
+    "scenario": "matched",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "questions",
+    "mean_difference": 0.042000000000000884,
+    "ci95": [
+      -0.19199999999999734,
+      0.19099999999999967
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.19500000000000028
+      },
+      {
+        "seed": 22,
+        "difference": 0.07500000000000284
+      },
+      {
+        "seed": 33,
+        "difference": 0.134999999999998
+      },
+      {
+        "seed": 44,
+        "difference": -0.4099999999999966
+      },
+      {
+        "seed": 55,
+        "difference": 0.21499999999999986
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "objective",
+    "mean_difference": -0.04460000000000015,
+    "ci95": [
+      -0.16920000000000038,
+      0.10160000000000018
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.21199999999999974
+      },
+      {
+        "seed": 22,
+        "difference": -0.08199999999999896
+      },
+      {
+        "seed": 33,
+        "difference": 0.02800000000000047
+      },
+      {
+        "seed": 44,
+        "difference": -0.2640000000000011
+      },
+      {
+        "seed": 55,
+        "difference": -0.11700000000000088
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "mae",
+    "mean_difference": -0.01700000000000008,
+    "ci95": [
+      -0.14699999999999996,
+      0.11499999999999985
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.21499999999999986
+      },
+      {
+        "seed": 22,
+        "difference": -0.03500000000000014
+      },
+      {
+        "seed": 33,
+        "difference": 0.06499999999999995
+      },
+      {
+        "seed": 44,
+        "difference": -0.23499999999999988
+      },
+      {
+        "seed": 55,
+        "difference": -0.0950000000000002
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "information_gain",
+    "strategy_b": "information_gain_map",
+    "metric": "questions",
+    "mean_difference": -0.13799999999999954,
+    "ci95": [
+      -0.19699999999999845,
+      -0.06799999999999926
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.015000000000000568
+      },
+      {
+        "seed": 22,
+        "difference": -0.23499999999999943
+      },
+      {
+        "seed": 33,
+        "difference": -0.18499999999999517
+      },
+      {
+        "seed": 44,
+        "difference": -0.14500000000000313
+      },
+      {
+        "seed": 55,
+        "difference": -0.10999999999999943
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "objective",
+    "mean_difference": 0.03320000000000043,
+    "ci95": [
+      -0.13179999999999942,
+      0.1982000000000003
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.24099999999999966
+      },
+      {
+        "seed": 22,
+        "difference": -0.13099999999999845
+      },
+      {
+        "seed": 33,
+        "difference": -0.21000000000000085
+      },
+      {
+        "seed": 44,
+        "difference": 0.023000000000001464
+      },
+      {
+        "seed": 55,
+        "difference": 0.24300000000000033
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "mae",
+    "mean_difference": 0.03399999999999999,
+    "ci95": [
+      -0.14600000000000019,
+      0.21400000000000013
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.2450000000000001
+      },
+      {
+        "seed": 22,
+        "difference": -0.13000000000000034
+      },
+      {
+        "seed": 33,
+        "difference": -0.26000000000000023
+      },
+      {
+        "seed": 44,
+        "difference": 0.050000000000000266
+      },
+      {
+        "seed": 55,
+        "difference": 0.2650000000000001
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "random_search_optimized",
+    "metric": "questions",
+    "mean_difference": -0.003999999999999204,
+    "ci95": [
+      -0.10399999999999779,
+      0.12700000000000103
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.020000000000003126
+      },
+      {
+        "seed": 22,
+        "difference": -0.0049999999999954525
+      },
+      {
+        "seed": 33,
+        "difference": 0.25
+      },
+      {
+        "seed": 44,
+        "difference": -0.134999999999998
+      },
+      {
+        "seed": 55,
+        "difference": -0.10999999999999943
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "objective",
+    "mean_difference": 0.08019999999999997,
+    "ci95": [
+      -0.025600000000000022,
+      0.18319999999999936
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.24099999999999966
+      },
+      {
+        "seed": 22,
+        "difference": -0.0389999999999997
+      },
+      {
+        "seed": 33,
+        "difference": -0.08099999999999952
+      },
+      {
+        "seed": 44,
+        "difference": 0.12600000000000122
+      },
+      {
+        "seed": 55,
+        "difference": 0.15399999999999814
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "mae",
+    "mean_difference": 0.09400000000000004,
+    "ci95": [
+      -0.011025000000000097,
+      0.1870000000000002
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": 0.2450000000000001
+      },
+      {
+        "seed": 22,
+        "difference": 0.009999999999999787
+      },
+      {
+        "seed": 33,
+        "difference": -0.07500000000000018
+      },
+      {
+        "seed": 44,
+        "difference": 0.13500000000000023
+      },
+      {
+        "seed": 55,
+        "difference": 0.15500000000000025
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "grid_search_optimized",
+    "metric": "questions",
+    "mean_difference": -0.0690000000000012,
+    "ci95": [
+      -0.15899999999999892,
+      -0.016000000000002502
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.020000000000003126
+      },
+      {
+        "seed": 22,
+        "difference": -0.24499999999999744
+      },
+      {
+        "seed": 33,
+        "difference": -0.030000000000001137
+      },
+      {
+        "seed": 44,
+        "difference": -0.045000000000001705
+      },
+      {
+        "seed": 55,
+        "difference": -0.005000000000002558
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "objective",
+    "mean_difference": -0.09399999999999942,
+    "ci95": [
+      -0.285799999999999,
+      0.08760000000000083
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.40399999999999814
+      },
+      {
+        "seed": 22,
+        "difference": 0.0600000000000005
+      },
+      {
+        "seed": 33,
+        "difference": -0.277000000000001
+      },
+      {
+        "seed": 44,
+        "difference": 0.1670000000000016
+      },
+      {
+        "seed": 55,
+        "difference": -0.016000000000000014
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "mae",
+    "mean_difference": -0.07099999999999991,
+    "ci95": [
+      -0.2829999999999998,
+      0.125
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.3899999999999997
+      },
+      {
+        "seed": 22,
+        "difference": 0.04499999999999993
+      },
+      {
+        "seed": 33,
+        "difference": -0.29000000000000004
+      },
+      {
+        "seed": 44,
+        "difference": 0.2549999999999999
+      },
+      {
+        "seed": 55,
+        "difference": 0.025000000000000355
+      }
+    ]
+  },
+  {
+    "scenario": "shifted",
+    "strategy_a": "bo_optimized",
+    "strategy_b": "information_gain",
+    "metric": "questions",
+    "mean_difference": -0.11500000000000057,
+    "ci95": [
+      -0.29199999999999876,
+      0.04200000000000017
+    ],
+    "n_seeds": 5,
+    "seed_differences": [
+      {
+        "seed": 11,
+        "difference": -0.07000000000000028
+      },
+      {
+        "seed": 22,
+        "difference": 0.07500000000000284
+      },
+      {
+        "seed": 33,
+        "difference": 0.06499999999999773
+      },
+      {
+        "seed": 44,
+        "difference": -0.4399999999999977
+      },
+      {
+        "seed": 55,
+        "difference": -0.2050000000000054
+      }
+    ]
+  }
+]

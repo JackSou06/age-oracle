@@ -1,0 +1,74 @@
+{
+  "source": "observed_bo_winner_selected_on_independent_validation",
+  "policy": {
+    "threshold": 0.95,
+    "diversity": 0.11981750856181891,
+    "cost": 0.36098280995465876,
+    "max_questions": 40,
+    "estimator": "median"
+  },
+  "selected_bo_seed": 44,
+  "bank_sha256": "befb27b72d5387ffbde02587a653154392701c861a8d53653b3f5e9bb224cdbd",
+  "validation_seed": 90001,
+  "validation_users": 300,
+  "validation_scenario": "matched",
+  "candidates": [
+    {
+      "seed": 11,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.8282472623382929,
+        "cost": 0.45834473593081465,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "validation_objective": 7.714666666666668
+    },
+    {
+      "seed": 22,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.3603420133280715,
+        "cost": 0.4924123939577824,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "validation_objective": 7.736
+    },
+    {
+      "seed": 33,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.9327224952291708,
+        "cost": 0.004350267663232076,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "validation_objective": 7.73
+    },
+    {
+      "seed": 44,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.11981750856181891,
+        "cost": 0.36098280995465876,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "validation_objective": 7.7026666666666666
+    },
+    {
+      "seed": 55,
+      "policy": {
+        "threshold": 0.95,
+        "diversity": 0.3542898049119455,
+        "cost": 0.0657012782018018,
+        "max_questions": 40,
+        "estimator": "median"
+      },
+      "validation_objective": 7.782666666666667
+    }
+  ],
+  "evaluated_bank_sha256": "8e8c2d1b688bb9cf2ffed5776ffe578a80e0c067664f9f6518b6cf67c93d5832",
+  "metadata_revision": "Removed obsolete random-mode description; question text, order, likelihood models, and evaluated policy are unchanged."
+}
