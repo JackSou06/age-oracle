@@ -1,0 +1,10 @@
+import { mkdir, readFile, copyFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+const root=new URL('../',import.meta.url);
+const project=new URL('../',root);
+const bank=await readFile(new URL('data/questions.json',project));
+const artifact=JSON.parse(await readFile(new URL('results/deployed_policy.json',project),'utf8'));
+if(createHash('sha256').update(bank).digest('hex')!==artifact.bank_sha256)throw new Error('Question bank and BO artifact do not match');
+if(artifact.policy.threshold!==.95||artifact.policy.max_questions!==40)throw new Error('Expected 95% and 40-question policy');
+await mkdir(new URL('public/data/',root),{recursive:true});
+for(const [source,dest] of [['data/questions.json','public/data/questions.json'],['results/deployed_policy.json','public/data/deployed_policy.json'],['results/benchmark.json','public/data/benchmark.json'],['results/report.html','public/report.html']])await copyFile(new URL(source,project),new URL(dest,root));
